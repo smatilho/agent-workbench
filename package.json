@@ -1,0 +1,33 @@
+{
+  "name": "agent-workbench",
+  "version": "1.0.0",
+  "description": "This repo mirrors the lean `agent-scripts` workflow:",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/smatilho/agent-workbench.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/smatilho/agent-workbench/issues"
+  },
+  "homepage": "https://github.com/smatilho/agent-workbench#readme",
+  "dependencies": {
+    "commander": "^14.0.3",
+    "puppeteer-core": "^24.37.5",
+    "tsx": "^4.21.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.0",
+    "typescript": "^5.9.3"
+  }
+}
